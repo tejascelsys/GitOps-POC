@@ -3,7 +3,7 @@ name: Dataiku GitOps PR
 on:
   pull_request:
     branches:
-      - prod
+      - Testing
 
 jobs:
   run-tests:
